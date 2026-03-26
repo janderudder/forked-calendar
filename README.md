@@ -59,6 +59,7 @@ const username = window.prompt("username")
 const password = window.prompt("password")
 createCalendar(
     [{ serverUrl: serverUrl, headers: getBasicAuthHeaders({ username, password }) }],
+    [],
     document.getElementById("open-calendar"),
 )
 ```
